@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">WellnessApp</string>
+    <string name="fruit_salad">
+        Healthy Recipes\n\n1.
+        Fruit Salad\nA mix of fresh fruits like bananas, apples, and oranges.\n\n2.
+        Grilled Chicken\nLow-fat grilled chicken served with vegetables.\n\n3.
+        Vegetable Stir Fry\nCarrots, broccoli, and peppers cooked lightly.\n\n4.
+        Oatmeal Breakfast\nOats with milk and fruits.\n\n5.
+        Avocado Toast\nWhole grain bread topped with avocado.\n\n6.
+        Boiled Eggs\nRich in protein and easy to prepare.\n\n7.
+        Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n8.
+        Brown Rice and Beans\nHealthy and full of fiber.\n\n9.
+        Baked Fish\nFish baked with lemon and spices.\n\n10.
+        Greek Yogurt with Honey\nGood for digestion and very nutritious.
+    </string>
+    <string name="nutrition_advice">
+        Key Nutritional Guidelines
+
+    Prioritize Whole Foods: Eat a variety of vegetables, fruits, legumes, nuts, and whole grains daily.
+    Limit Added Sugars: Restrict free sugar intake to less than 10% of total energy, ideally below 5% (around 6 teaspoons).
+    Manage Fat Intake: Keep total fat under 30% of daily energy, favoring unsaturated fats (fish, nuts, olive oil) over saturated fats (red meat, butter) and trans fats.
+    Reduce Salt: Consume less than
+
+of salt (about 1 teaspoon) per day, including salt in processed foods.
+Stay Hydrated: Drink plenty of water throughout the day, limiting sugary drinks, sodas, and high-calorie coffee additives.
+Control Portions: Maintain a balanced diet by managing portion sizes to avoid overeating, even with healthy foods.
+Limit Processed Foods: Reduce consumption of fried, packaged, and fast foods high in unhealthy fats and sugar.
+Fiber Intake: Choose whole-grain bread, pasta, and cereals over refined white flour products.
+    </string>
+    <string name="meditation">
+        Meditation is a mind-body practice used to increase calmness, physical relaxation, and psychological balance by focusing attention and eliminating distracting thoughts.
+        \It often involves sitting comfortably, focusing on the breath, and observing thoughts without judgment.
+        \Regular practice can reduce stress, anxiety, and pain while improving focus.
+    </string>
+    <string name="hydration_alert">
+        Hydration alert apps
+        They help you maintain optimal water intake through personalized daily goals based on weight and activity,
+        \sending timely notifications to ensure consistent drinking throughout the day.
+        \These apps often feature trackers for various beverage types, graph analytics to track progress,
+        \and smart alerts that prevent interruptions during sleep.
+    </string>
+    <string name="start_exercise">
+        Regular exercise improves physical health, mental wellbeing, and longevity by strengthening muscles, improving cardiovascular health, and reducing chronic disease risk.
+        \Adults should aim for at least 150 minutes of moderate or 75 minutes of vigorous aerobic activity weekly, plus strength training twice a week.
+Key Exercise Principles
+
+    \=>Consistency: Daily, small amounts of activity are better than none; consistency builds habits.
+    \=>Progression: Start slowly and gradually increase intensity or duration to avoid injury.
+    =\>Variety: Mix aerobic (walking, swimming) and strength (lifting weights, resistance bands) exercises.
+
+Common Exercise Types and Tips
+
+    \=>Aerobic Activity: Brisk walking, cycling, or dancing to raise heart rate.
+    \=>Strength Training: Using body weight (planks, squats) or equipment to work major muscle groups.
+    \=>Flexibility/Balance: Yoga or stretching to improve mobility.
+    \=>At-Home Options: Utilize simple moves like knee-to-elbow, lunges, or push-ups.
+    </string>
+    <string name="daily_motivation">
+        Daily motivation for wellness stems from consistency, small actionable steps, and self-compassion rather than perfection.
+        \Focus on building daily habits like mindful movement, nutrient-dense nutrition, and rest to fuel your body and mind.
+        \Celebrate small wins, set clear goals, and protect your energy to maintain long-term momentum.
+    </string>
+    <string name="weekly_goals">
+
+        Weekly wellness goals should focus on balanced, actionable habits across physical, mental, and social dimensions.
+        \Set specific targets like 30–60 minutes of daily activity, eating 5+ servings of fruits/vegetables, securing 7–8 hours of sleep, meditating,
+        \and scheduling screen-free family time to improve overall quality of life.
+    Physical Wellness Goals
+
+    Exercise: Aim for 30–60 minutes of activity, 3–5 days this week.
+    Nutrition: Include at least one green vegetable with dinner and replace refined grains with whole grains.
+    Hydration: Drink at least 2 liters of water daily.
+    Mobility: Get up and stretch every 50–60 minutes during work hours.
+
+    Mental/Emotional Wellness Goals
+
+    Sleep: Maintain a consistent sleep/wake schedule for 7–8 hours daily.
+    Mindfulness: Dedicate 10 minutes daily for meditation, prayer, or quiet reflection.
+    Digital Detox: Plan one screen-free evening for family time or a hobby.
+    Positivity: Write down three things you are grateful for each morning.
+
+    Social/Environmental Wellness Goals
+
+    Connection: Schedule a phone call or coffee date with a friend.
+    Environment: Tidy up your workspace to improve focus and reduce stress.
+    Growth: Try one new, simple activity to challenge your routine.
+    </string>
+    <string name="check_progress">
+        Key Methods to Check Progress
+
+    Wearable Devices: Utilize devices to track heart rate, sleep quality, daily steps, and calories
+        \burned.
+    Documentation: Keep a wellness journal or use apps to track food intake, moods, and workout
+        \intensity.
+    Regular Assessments: Perform self-assessments or schedule check-ups with professionals (trainers
+        \, doctors) to review progress.
+    Visual Tracking: Take before-and-after photos to track physical changes that numbers might not show.
+    Reflect and Adjust: Periodically review goals to see if they are still relevant and adjust
+        \strategies for success.
+    Celebrate Milestones: Reward yourself for reaching smaller, incremental goals to maintain motivation.
+    </string>
+</resources>
